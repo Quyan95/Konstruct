@@ -1,0 +1,101 @@
+@media screen and (max-width: 960px) {
+    .container {
+        padding: 0 15px;
+    }
+
+    /* header */
+    .header {
+        padding: 40px 15px;
+    }
+
+    /* navbar */
+    .nav__items {
+        padding: 50px 0 25px;
+        justify-content: space-between;
+        gap: 15px;
+        flex-wrap: wrap;
+    }
+
+    /* About */
+    .about__items {
+        justify-content: center;
+    }
+
+    /* Services */
+    .services__title {
+        justify-content: center;
+    }
+
+    .services__title-items {
+        margin-left: 105px;
+        text-align: center;
+    }
+
+    .services__title-items>.line {
+        margin: 11px auto 0;
+    }
+
+    .services__cards {
+        justify-content: center;
+    }
+
+    /* Newsletter */
+    .newsletter__items {
+        justify-content: center;
+    }
+
+    /* footer */
+    .footer__items {
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        justify-items: stretch;
+        gap: 15px;
+    }
+}
+
+@media screen and (max-width: 540px) {
+
+    /* navbar */
+    .nav {
+        display: none;
+    }
+
+    .nav__items {
+        justify-content: center;
+    }
+
+    /* About */
+    .about__items-right {
+        justify-content: center;
+        flex-wrap: wrap;
+    }
+
+    /* Services */
+    .services__title-items {
+        margin: 0;
+    }
+
+    /* Newsletter */
+    .email-form {
+        flex-wrap: wrap;
+    }
+
+    /* footer */
+    .footer__items-company,
+    .icons {
+        display: none;
+    }
+
+    .contacts {
+        text-align: right;
+    }
+
+    .list_flex {
+        justify-content: flex-start;
+    }
+
+    .list_flex-items:last-child {
+        display: none;
+    }
+
+}
